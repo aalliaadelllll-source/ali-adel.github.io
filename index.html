@@ -5,11 +5,12 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>علي عادل | Web Application Security &amp; Application Development</title>
 <meta name="description" content="Ali Adel — Cybersecurity engineering student, web application security and application development portfolio.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700;800&family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
 <link rel="stylesheet" href="stl.css">
 </head>
 <body>
+<a class="skip-link" href="#home">انتقل إلى المحتوى</a>
 
 <!-- background layers -->
 <div class="bg-grid"></div>
@@ -22,7 +23,7 @@
     <a href="#home" class="brand">
       <span class="brand-bracket">&lt;</span>Ali_Adel<span class="brand-bracket">/&gt;</span>
     </a>
-    <button class="nav-toggle" id="navToggle" aria-label="فتح القائمة">
+    <button class="nav-toggle" id="navToggle" aria-label="فتح القائمة" aria-controls="navLinks" aria-expanded="false">
       <span></span><span></span><span></span>
     </button>
     <nav class="nav-links" id="navLinks">
@@ -45,7 +46,7 @@
         <span class="dot dot-r"></span><span class="dot dot-y"></span><span class="dot dot-g"></span>
         <span class="terminal-title">guest@ali-adel:~</span>
       </div>
-      <div class="terminal-body" id="terminalBody"></div>
+      <div class="terminal-body" id="terminalBody"><div class="line-prompt">$ whoami</div><div class="line-out">Ali Adel</div><div class="line-role">Web Application Security / Application Development</div></div>
     </div>
 
     <div class="hero-photo-frame">
@@ -60,7 +61,7 @@
       <div class="hero-photo-corner tr"></div>
       <div class="hero-photo-corner bl"></div>
       <div class="hero-photo-corner br"></div>
-      <div class="hero-photo-tag">STATUS: <span class="tag-online">ONLINE</span></div>
+      <div class="hero-photo-tag">FOCUS: <span class="tag-online">APPSEC</span></div>
     </div>
 
     <div class="hero-text">
@@ -71,7 +72,7 @@
       </p>
       <div class="hero-actions">
         <a href="#contact" class="btn btn-primary">تواصل معي</a>
-        <a href="#skills" class="btn btn-ghost">شاهد مهاراتي</a>
+        <a href="#projects" class="btn btn-ghost">شاهد مشاريعي</a>
       </div>
       <div class="hero-meta">
         <div class="meta-item"><span class="meta-label">LOCATION</span><span class="meta-value">Iraq</span></div>
@@ -94,10 +95,7 @@
         <p>
           أنا <strong>علي عادل</strong>، طالب هندسة الأمن السيبراني في جامعة المثنى (التخرج المتوقع 2029). أركز على أمن تطبيقات الويب وتحليل الثغرات، وأطبق مبادئ الأمان والخصوصية في مشاريعي البرمجية.
         </p>
-        <p>
-          هدفي مو بس أسوي موقع "يبين حلو"، هدفي أسوي موقع يشتغل صح، يحمّل بسرعة، ويكون محصّن ضد
-          الثغرات الشائعة. أؤمن إن الأمان مو إضافة تجيها بالآخر، لازم تكون جزء من التصميم من أول سطر كود.
-        </p>
+        <p>أهتم بفهم الثغرات وأسبابها وتوثيق نتائج الاختبارات ضمن نطاق مصرح به، وبناء تطبيقات تراعي حماية البيانات منذ التصميم.</p>
         <div class="about-quote">
           <span class="quote-mark">&gt;_</span>
           "Build it like you're going to break it."
@@ -105,28 +103,10 @@
       </div>
 
       <div class="about-stack">
-        <div class="stack-card"><h3>Volunteer Experience | العمل التطوعي</h3><p>المشاركة التطوعية في خدمة زوار الأربعين في كربلاء، ضمن فعالية خدمة عامة واسعة النطاق.</p></div>
-        <div class="stack-card"><h3>Technical Foundations</h3><p>Python، Linux، Windows، Networking، OSINT، HTML، CSS، JavaScript.</p></div>
-        <div class="stack-card"><h3>Education &amp; Training</h3><p>جامعة المثنى — هندسة الأمن السيبراني. تدريبات TryHackMe في اختبار الاختراق وأساسيات الويب وSOC (تدريب جزئي، دون ادعاء شهادة).</p></div>
-        <div class="stack-card">
-          <span class="stack-icon">🛡️</span>
-          <h3>Security Mindset</h3>
-          <p>تحليل الثغرات وفهم نقاط الضعف في تطبيقات الويب</p>
-        </div>
-        <div class="stack-card">
-          <span class="stack-icon">💻</span>
-          <h3>Web Development</h3>
-          <p>بناء مواقع كاملة من الواجهة إلى قواعد البيانات</p>
-        </div>
-        <div class="stack-card">
-          <span class="stack-icon">🎓</span>
-          <h3>Engineering Student</h3>
-          <p>دراسة أكاديمية في هندسة الأمن السيبراني</p>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
+<div class="stack-card"><h3>التعليم</h3><p>جامعة المثنى — هندسة الأمن السيبراني، التخرج المتوقع 2029.</p></div>
+<div class="stack-card"><h3>التدريب العملي</h3><p>TryHackMe: Junior Penetration Tester، Web Fundamentals، وأجزاء من SOC Level 1. تدريبات تعليمية وليست شهادات مهنية.</p></div>
+<div class="stack-card"><h3>العمل التطوعي</h3><p>خدمة زوار الأربعين في كربلاء والمساهمة في فعالية خدمة عامة واسعة النطاق.</p></div>
+</div></div></div></section>
 
 <!-- ============ SKILLS ============ -->
 <section class="section section-alt" id="skills">
@@ -141,7 +121,7 @@
           <li><span>HTML5 / CSS3</span></li>
           <li><span>JavaScript</span></li>
           <li><span>Responsive Design</span></li>
-          <li><span>Flutter / Dart</span></li>
+          <li><span>Flutter / Dart</span></li><li><span>Python</span></li>
         </ul>
       </div>
       <div class="skill-col">
@@ -150,7 +130,7 @@
           <li><span>Web Vulnerability Analysis</span></li>
           <li><span>OWASP Top 10</span></li>
           <li><span>Reconnaissance</span></li>
-          <li><span>OSINT / Networking</span></li>
+          <li><span>OSINT / Networking</span></li><li><span>Linux / Windows Fundamentals</span></li>
         </ul>
       </div>
     </div>
@@ -172,7 +152,7 @@
       <div class="service-card">
         <span class="service-num">02</span>
         <h3>فحص أمان المواقع</h3>
-        <p>مسح واكتشاف الثغرات الشائعة وتقديم تقرير واضح بالمشاكل وحلولها.</p>
+        <p>اختبار الثغرات ضمن نطاق مصرح به، وتوثيق النتائج واقتراح المعالجات.</p>
       </div>
       <div class="service-card">
         <span class="service-num">03</span>
@@ -183,7 +163,7 @@
   </div>
 </section>
 
-<!-- ============ PROJECTS (placeholder for future) ============ -->
+<!-- Projects -->
 <section class="section section-alt" id="projects">
   <div class="section-inner">
     <p class="section-tag">04 // الأعمال</p>
@@ -193,7 +173,7 @@
         <span class="service-num">01 // ANDROID</span>
         <h3>Nafs | زكاة النفس</h3>
         <p>تطبيق للمحاسبة الذاتية وتنظيم المهام واليوميات الخاصة، يدعم العربية والإنجليزية، مع تصميم يركز على الخصوصية والتخزين المحلي المشفر.</p>
-        <p dir="ltr">Flutter · Dart · Android · AppSec</p>
+        <p dir="ltr">Flutter · Dart · Android · AppSec</p><p>تصميم أمني يتضمن التخزين المشفر AES-GCM، وقفل PIN والبصمة، ونسخاً احتياطية مشفرة. لم يخضع الإصدار التنفيذي لتدقيق مستقل.</p>
         <div class="hero-actions">
           <a class="btn btn-primary" href="https://github.com/aalliaadelllll-source/nafs-app/releases" target="_blank" rel="noopener noreferrer">إصدارات Android</a>
           <a class="btn btn-ghost" href="https://github.com/aalliaadelllll-source/nafs-app" target="_blank" rel="noopener noreferrer">تفاصيل المشروع</a>
@@ -226,6 +206,6 @@
   <p>© <span id="year"></span> Ali Adel — Built with HTML, CSS &amp; JavaScript</p>
 </footer>
 
-<script src="index.js"></script>
+<script src="index.js" defer></script>
 </body>
 </html>
